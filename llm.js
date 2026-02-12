@@ -2,7 +2,8 @@ import { GoogleGenAI } from "@google/genai";
 import readlineSync from "readline-sync";
 
 const ai = new GoogleGenAI({ apiKey: "AIzaSyCFbbhU4GmXHdIXTt4SbmSFuEHw2AiDbk4" });
-
+-------------------------------------------------------------------------------------------
+  //stores chats
 const history = [];
 
 async function chatting(prob) {
@@ -25,8 +26,9 @@ async function chatting(prob) {
 
   console.log("AI:", response.text);
 }
-
-async function main() {
+------------------------------------------------------------------------------------------
+//answer on basis trained data
+  async function main() {
   while (true) {
     const prob = readlineSync.question("Ask any question --> ");
     
@@ -37,3 +39,4 @@ async function main() {
 }
 
 main();
+
